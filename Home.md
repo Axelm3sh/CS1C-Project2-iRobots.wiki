@@ -1,6 +1,6 @@
 Welcome to the CS1C-Project2-iRobots wiki!
 ----------
-***Make a New Page over and up there in green! -----------------------------------------------------------------------------------------------------> ^***
+***Make a New Page over and up there in green! ---------------------------------------------------> ^***
 ![](http://i.imgur.com/rGGJNmO.jpg)
 * **PRODUCT OWNER -** Clive 
 
@@ -12,4 +12,3 @@ Welcome to the CS1C-Project2-iRobots wiki!
 
 
 
-***Save a Edited Page over and down here in green! -----------------------------------------------------------------------------------------------> \/***
