@@ -11,4 +11,3 @@ Welcome to the CS1C-Project2-iRobots wiki!
 * **TEAM MEMBER -** Matt  
 
 
-***Save a Edited Page over and down in the corner \/***
