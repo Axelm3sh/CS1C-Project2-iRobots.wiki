@@ -1,6 +1,6 @@
 #9  As a Prospective Customer, I'd like to be able to find a page if I want to find out information about the company.
-  a. Story Point:  1-Simple 10-Complex (Decided by Democracy)  
-  b. Priority:  1-High 10-Low (Decided by Democracy)  
+  a. Story Point:  1  
+  b. Priority: 10  
   c. Tasks and Tests:  -----------to be continued ------------------              
   d. Finished Condition: Customer is able to view a page that shows our company's information and how to contact us.
 
